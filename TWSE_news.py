@@ -58,7 +58,7 @@ def send_outlook_email(receiver_email, subject, body):
 
 # --- 執行流程 ---
 
-file_path = r'\\cxlsvr173\Bloomberg-證券投資部\SlovenijaQQQ\998.子瑋\TWSE_重訊.csv'
+file_path = r'TWSE_重訊.csv'
 config = process_twse_csv(file_path)
 
 if config:
