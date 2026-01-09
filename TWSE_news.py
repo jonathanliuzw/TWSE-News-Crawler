@@ -2,7 +2,7 @@
 """
 Created on Wed Apr 21 09:19:55 2021
 
-@author: 00803351
+@author: 
 """
 
 import requests
